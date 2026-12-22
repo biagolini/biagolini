@@ -25,6 +25,7 @@ Before tech, I earned a **PhD in Ecology**, a research background that shaped ho
 
 I hold multiple Amazon Web Services (AWS) certifications, verified on [Credly](https://www.credly.com/users/biagolini). Click any badge to verify.
 
+[![AWS Certified DevOps Engineer Professional](https://images.credly.com/size/110x110/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png)](https://www.credly.com/badges/507c79f6-35f7-40ba-ae5f-0089508fbe62/public_url)
 [![AWS Certified Solutions Architect Professional](https://images.credly.com/size/110x110/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png)](https://www.credly.com/badges/c4da498f-cf8d-46d2-b3e1-7f31bce56431/public_url)
 [![AWS Certified Generative AI Developer Professional](https://images.credly.com/size/110x110/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob)](https://www.credly.com/badges/58783bab-7b7d-490d-a293-5ee4d8d72b15/public_url)
 [![AWS Certified Machine Learning Specialty](https://images.credly.com/size/110x110/images/778bde6c-ad1c-4312-ac33-2fa40d50a147/image.png)](https://www.credly.com/badges/86c54bac-21de-45ca-8ae1-03bd78d40118/public_url)
