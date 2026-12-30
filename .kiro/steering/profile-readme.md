@@ -44,7 +44,13 @@ Do not guess repository names or URLs; confirm them with `gh`. When touching AWS
 
 ## Badges and Links
 
-Social/content badges use `shields.io` with the `flat` style and a service logo. New badges must match that pattern. Certification badges use the Credly image (`images.credly.com/size/110x110/...`) wrapped in a link to the public verification URL (`credly.com/badges/<id>/public_url`). When adding a certification, confirm both the image URL and the verification URL before inserting.
+Social/content badges use `shields.io` with the `flat` style and a service logo. New badges must match that pattern. Certification badges use the Credly image wrapped in a link to the public verification URL (`credly.com/badges/<id>/public_url`). Every badge must use exactly this HTML form, on one line, so all images render at the same size:
+
+```html
+<a href="https://www.credly.com/badges/<id>/public_url"><img src="https://images.credly.com/images/<image-id>/<file>" alt="AWS Certified <Name>" width="150" height="150"></a>
+```
+
+Do not use the Markdown image syntax for certification badges. Use the original Credly image URL (`images.credly.com/images/...`, 600x600) without the `size/` path, because the `size/` variants are inconsistent (some are served at 110x110 and look blurry when enlarged). The explicit `width="150" height="150"` attributes are what keep the badges uniform. When adding a certification, confirm both the image URL and the verification URL (HTTP 200) before inserting. After any change to the badge list, check that every badge uses the same form and the same `width` and `height`, that the order follows the rules below, and that no badge is duplicated.
 
 ## Certification Badge Order
 
