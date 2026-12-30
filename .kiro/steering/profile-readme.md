@@ -46,6 +46,10 @@ Do not guess repository names or URLs; confirm them with `gh`. When touching AWS
 
 Social/content badges use `shields.io` with the `flat` style and a service logo. New badges must match that pattern. Certification badges use the Credly image (`images.credly.com/size/110x110/...`) wrapped in a link to the public verification URL (`credly.com/badges/<id>/public_url`). When adding a certification, confirm both the image URL and the verification URL before inserting.
 
+## Certification Badge Order
+
+Never add a new certification badge at the top or bottom by default. Place it according to this order: Professional first, then Specialty, then Associate, then Practitioner, then Business (for example AI Business Strategist). Within each group, sort alphabetically by certification name (for example, among Associate: CloudOps Engineer, Developer, Machine Learning Engineer, Solutions Architect). Early Adopter, training, and Well-Architected Proficient badges are not certifications and are not listed unless the user asks.
+
 ## What Not to Do
 
 Do not commit, push, or open pull requests unless explicitly asked. Keep edits focused and reversible. Do not add tracking, analytics, or third-party content the user did not request.

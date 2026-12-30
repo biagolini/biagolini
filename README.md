@@ -26,12 +26,13 @@ Before tech, I earned a **PhD in Ecology**, a research background that shaped ho
 I hold multiple Amazon Web Services (AWS) certifications, verified on [Credly](https://www.credly.com/users/biagolini). Click any badge to verify.
 
 [![AWS Certified DevOps Engineer Professional](https://images.credly.com/size/110x110/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png)](https://www.credly.com/badges/507c79f6-35f7-40ba-ae5f-0089508fbe62/public_url)
-[![AWS Certified Solutions Architect Professional](https://images.credly.com/size/110x110/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png)](https://www.credly.com/badges/c4da498f-cf8d-46d2-b3e1-7f31bce56431/public_url)
 [![AWS Certified Generative AI Developer Professional](https://images.credly.com/size/110x110/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob)](https://www.credly.com/badges/58783bab-7b7d-490d-a293-5ee4d8d72b15/public_url)
+[![AWS Certified Solutions Architect Professional](https://images.credly.com/size/110x110/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png)](https://www.credly.com/badges/c4da498f-cf8d-46d2-b3e1-7f31bce56431/public_url)
 [![AWS Certified Machine Learning Specialty](https://images.credly.com/size/110x110/images/778bde6c-ad1c-4312-ac33-2fa40d50a147/image.png)](https://www.credly.com/badges/86c54bac-21de-45ca-8ae1-03bd78d40118/public_url)
+[![AWS Certified CloudOps Engineer Associate](https://images.credly.com/size/110x110/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob)](https://www.credly.com/badges/aca62307-fd99-4a79-94b2-6c0f8eb8441b/public_url)
+[![AWS Certified Developer Associate](https://images.credly.com/size/110x110/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png)](https://www.credly.com/badges/9f1e13f2-3b34-4f07-867b-ea7f3c57865a/public_url)
 [![AWS Certified Machine Learning Engineer Associate](https://images.credly.com/size/110x110/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png)](https://www.credly.com/badges/a44e2e9e-5b1b-4aab-859f-27c799fb9363/public_url)
 [![AWS Certified Solutions Architect Associate](https://images.credly.com/size/110x110/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png)](https://www.credly.com/badges/46164d85-3463-4a6e-b266-d3c6fe50cf66/public_url)
-[![AWS Certified Developer Associate](https://images.credly.com/size/110x110/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png)](https://www.credly.com/badges/9f1e13f2-3b34-4f07-867b-ea7f3c57865a/public_url)
 [![AWS Certified AI Practitioner](https://images.credly.com/size/110x110/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png)](https://www.credly.com/badges/f0ffd984-737b-402d-8f0d-fce03a78a277/public_url)
 [![AWS Certified AI Business Strategist](https://images.credly.com/size/110x110/images/ed8c832e-b100-4ab8-8864-2fddb2e87b04/blob)](https://www.credly.com/badges/a6488d95-50e7-467a-8afd-58151f77b603/public_url)
 
